@@ -1,0 +1,12 @@
+Day 5/22 · STRANGLE-20 — no trade ⏸️
+
+Why: no entry (no market data at 10:00?)
+
+💡 Lesson: No trade, but not by choice: the bot had no market data at 10:00. That's an infrastructure miss to fix (start before 09:15), not a market call.
+
+📊 Running: 3 trades · 33% win · -0.01R · max DD -0.14R · +Rs 384 (paper)
+Swipe for the chart and the bot's full reasoning →
+—
+📄 Paper trading only. No real money. Not investment advice. I am not SEBI-registered. This is a build log of my trading bot.
+
+#algotrading #papertrading #tradingbot #tradingjournal #buildinpublic #quanttrading #python
